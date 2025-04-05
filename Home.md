@@ -40,3 +40,8 @@ When editing the label of an element it “jumps” to the right. This should be
 ### VS Code Extension
 
 Currently only the language server can be deployed as a Visual Studio Code extension. To enable all other features currently available in bigArchiMate they would have to be re-implemented without the Theia dependencies.
+
+
+### Error when packaging as an Electron app
+
+When trying to package the app for deployment (yarn theia:electron package) currently an error occurs.

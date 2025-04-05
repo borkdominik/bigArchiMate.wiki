@@ -44,4 +44,4 @@ Currently only the language server can be deployed as a Visual Studio Code exten
 
 ### Error when packaging as an Electron app
 
-When trying to package the app for deployment (yarn theia:electron package) currently an error occurs.
+When trying to package the app as an Electron app for deployment (yarn theia:electron package) currently an error occurs.

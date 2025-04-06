@@ -2,7 +2,7 @@
 
 ### Remove semantic highlighting of concept type keywords
 
-Tokens representing an ElementType, JunctionType or Relation type as defined in terminals.langium get highlighted in the editor if they are used in ids or references. This behaviour is unintended and should be removed. The Langium docs describe the issue in more detail: https://langium.org/docs/recipes/keywords-as-identifiers/.
+Tokens representing an ElementType, JunctionType or RelationType as defined in terminals.langium get highlighted in the editor if they are used in ids or references. This behaviour is unintended and should be removed. The Langium docs describe the issue in more detail: https://langium.org/docs/recipes/keywords-as-identifiers/.
 
 
 ### Split tab functionality for form and diagram editor

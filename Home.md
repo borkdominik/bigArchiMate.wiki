@@ -17,7 +17,7 @@ The diagram editor lacks certain features like grouping or an improved UX for cr
 
 ### Synchronization Improvements
 
-Changes to an id and deletions of concepts to not automatically get synchronized in all their usages.
+Changes to an id and deletions of concepts do not automatically get synchronized in all their usages.
 Also a “Delete from Model” diagram toolbar option in addition to the already existing “Delete from View” option would enhance UX in this regard.
 
 

@@ -21,16 +21,6 @@ Changes to an id and deletions of concepts do not automatically get synchronized
 Also a “Delete from Model” diagram toolbar option in addition to the already existing “Delete from View” option would enhance UX in this regard.
 
 
-### Improve Icon SVG of influence relation
-
-The current implementation of the SVG icon does not exactly represent the definition in the ArchiMate specification.
-
-
-### Flip aggregation/composition relation direction
-
-When adding an aggregation or composition the direction currently is the wrong way around.
-
-
 ### Visual bug when editing the label of an element
 
 When editing the label of an element it “jumps” to the right. This should be fixed.
